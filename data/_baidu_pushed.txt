@@ -3,3 +3,14 @@
 2026-12-05|2026-12-05-shuda-serta-365-ai-temperature-mattress.html|https://xn--uhst3n.cn/articles/2026-12-05-shuda-serta-365-ai-temperature-mattress.html|pushed
 2026-12-06|2026-12-06-nill-spring-china-hq-boxspring-launch.html|https://xn--uhst3n.cn/articles/2026-12-06-nill-spring-china-hq-boxspring-launch.html|pushed
 2026-12-07|2026-12-07-gujia-q3-mattress-strategy.html|https://xn--uhst3n.cn/articles/2026-12-07-gujia-q3-mattress-strategy.html|pushed
+2026-12-08 | 1 | 新文 2026-12-08-ai-mattress-value-judgment.html（AI智能床垫：睡眠革命还是万元智商税？拆开「AI」看钱花在哪），success:1, remain:9
+               | 部署 commit 8419ad7b3000b829e42960847b338b42af74cad8（父 34d38d03），57 文件全量同步；Pages 确认后核验通过
+               | 主题：知识型+消费决策深度稿（区别于过去 5 篇品牌事件稿）——市场热度（5737 亿/5% 渗透率/喜临门 9626 元月销 1.8 亿）→「AI」拆开看（监测成熟/干预物理调节/斯坦福+PSG 证据）→万元价差三层账单→决策三问框架
+               | 事实来源：界面新闻 12-07 深度稿 + 什么值得买社区稿（两条外链 rel="noopener nofollow"）；艾媒咨询/奥维云网（腾讯新闻报道）/新京报为数据源；归因逐条执行（厂商数字标注/PSG 一项对照实验/电动床架商家说法）
+               | 正文 2308 汉字（严格口径，深度稿 2200–2600）、床垫 23 次（1.00%）、wordCount=2308 动态比对；desc 锁 154 全字符；定义句 60 全字符
+               | 联审：seo-report（91/100，P0 归零）/ editor-report（87/100，合规 11 项 PASS、零 P0/P1）/ link-report（83→91/100，nofollow 裁决+4 回链）三份；三方收敛于正文 0 改动
+               | 关键护栏：H2-4 决策三问列点渲染为 ul/li（精选摘要结构，构建断言）；markdown 粗体转换；列点行丢失 bug 修复（159 字回归）；5 条内链全匹配；禁链 sleep-economy-report 0 命中
+               | 集成：全站 45 页 nav/footer 同步；首页新卡 1 张、新链 3 处；4 条差异化回链（pinpai-paixing/shuimian-baiguan/10-25 智能分级/12-04 T12）；sitemap 44→45；二次运行幂等全 0；顺手修复 5 处历史挤行
+               | 线上核验 39 项全通过、失败 0 项（?v=20261208r1）；线上/本地 MD5 173746001379bbef6a3e1a860fb2bc41
+               | 脚本：build_ai_mattax.py + integrate_ai_mattax.py + count_strict_1208.py + verify_online_ai_mattax.py
+               | 交付报告：reports/xingye-2026-12-08.md
