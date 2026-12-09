@@ -24,3 +24,13 @@
                | 线上核验 42/42 全通过、失败 0（?v=20261209r1）；线上/本地 MD5 12a9a7534dfd3ee2073fc8bacf328693
                | 脚本：write_draft_1209.py + build_mengbaihe_wanda.py + integrate_mengbaihe_wanda.py + count_strict_1209.py + verify_online_mengbaihe_wanda.py
                | 交付报告：reports/xingye-2026-12-09.md
+2026-12-10 | 1 | 新文 2026-12-10-hotel-mpi-mattress-procurement-brands.html（2026酒店采购指数标杆品牌发布：床垫类10品牌上榜，42品类269品牌），success:1, remain:9
+               | 部署 commit ba900b2f（并发会话主发布）+ c83ec164（本会话全树同步复核），59 文件全树同步，Pages built
+               | 主题：11月20日第二届MPI酒店采购盛典（杭州国际博览中心二期，2026浙江文旅创新展ICTE核心论坛），迈点研究院发布「2026酒店采购指数标杆品牌」，覆盖床垫等42个供应链品类、269个品牌，床垫类喜临门/金可儿/舒达等10品牌上榜；「酒店B2B供应链」聚类首篇（事件型快讯）
+               | 四源核验：舜网新闻频道（转和讯网）/直客通公众号/苏高新数科公众号 2026-12-09 三源同文 + 北方网 12-02 第四源印证；导语两条 noopener nofollow 外链；全部数字与品牌名单归因榜单原文，本站未作独立核实、不构成选购建议
+               | 正文 1016 汉字（严格口径，目标 950–1050）、床垫 12 次（1.18%，目标 1.0–1.4%）；meta description 156 全字符；JSON-LD 5 节点 Article（非 NewsArticle），wordCount=1016 动态一致、citation=2、datePublished 2026-12-10
+               | 联审：SEO 91 / 编辑 90 / 链接 92，三方零 P0 零 P1、一次收敛零修复；12-09 稿三类问题（引号/wordCount/导航重复）在构建阶段前置规避
+               | 集成：全站 47 页 nav/footer 同步（幂等）；首页新卡 1 张、新链 3 处；12-09 稿 related 入站回链；sitemap 46→47（lastmod 2026-12-10、priority 0.7）
+               | 线上核验 41/41 全通过、失败 0（?v=20261210r1）；线上/本地 MD5 23a2022124bb35cb62849cf9cdb82416
+               | 脚本：build_mpi_mattax.py + integrate_mpi_mattax.py + count_strict_1210.py + verify_online_mpi_mattax.py
+               | 交付报告：reports/xingye-2026-12-10.md
