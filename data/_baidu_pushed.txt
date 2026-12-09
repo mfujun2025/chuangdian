@@ -14,3 +14,13 @@
                | 线上核验 39 项全通过、失败 0 项（?v=20261208r1）；线上/本地 MD5 173746001379bbef6a3e1a860fb2bc41
                | 脚本：build_ai_mattax.py + integrate_ai_mattax.py + count_strict_1208.py + verify_online_ai_mattax.py
                | 交付报告：reports/xingye-2026-12-08.md
+2026-12-09 | 1 | 新文 2026-12-09-mengbaihe-wanda-hotel-0ya-smart-room.html（梦百合×万达酒店签约：全国首个「智能床0压房」落地，20家酒店客房床垫与智能床全面升级），success:1, remain:8
+               | 部署 commit 11835608f（首次发布）+ 60e90ca24（wordCount 同步至 1030）+ 65e1a14cd（12-09 nav 去重），58 文件全树同步，Pages built
+               | 主题：12月8日梦百合与万达酒店及度假村在长沙万达文华酒店签约，联合发布全国首个「智能床0压房」智能深睡房型，首批试点落地 20 家万达酒店；「酒店渠道场景」聚类首篇（事件型快讯）
+               | 三源同文：长沙晚报·掌上长沙 / 湖南日报·新湖南 / 红网时刻 2026-12-08（三条 noopener nofollow 外链）；企业数字（超万家酒店/150万间0压房/340余家项目/5.5万间客房）归因「据发布会介绍」；康剑、印书虎引语逐字引号
+               | 正文 1030 汉字（严格口径，目标 950–1050）、床垫 12 次（1.17%，目标 1.0–1.4%）；meta description 160 全字符；JSON-LD 5 节点 Article（非 NewsArticle），wordCount=1030 动态一致、citation=3
+               | 联审：SEO 92 / 编辑 89（P1 引号修复 1029→1030）/ 链接 85→91（P1×3）；线上核验曾暴露 2 项 FAIL（wordCount 未同步、归因断言未适配外链锚文本）均修复复验
+               | 集成：全站 46 页 nav/footer 同步（canonical list 重建、幂等去重）；首页新卡 1 张、新链 3 处；12-08 稿 related 入站回链（酒店渠道↔消费决策双向闭环）；sitemap 45→46（lastmod 2026-12-09、priority 0.7）
+               | 线上核验 42/42 全通过、失败 0（?v=20261209r1）；线上/本地 MD5 12a9a7534dfd3ee2073fc8bacf328693
+               | 脚本：write_draft_1209.py + build_mengbaihe_wanda.py + integrate_mengbaihe_wanda.py + count_strict_1209.py + verify_online_mengbaihe_wanda.py
+               | 交付报告：reports/xingye-2026-12-09.md
