@@ -34,3 +34,13 @@
                | 线上核验 41/41 全通过、失败 0（?v=20261210r1）；线上/本地 MD5 23a2022124bb35cb62849cf9cdb82416
                | 脚本：build_mpi_mattax.py + integrate_mpi_mattax.py + count_strict_1210.py + verify_online_mpi_mattax.py
                | 交付报告：reports/xingye-2026-12-10.md
+2026-12-11 | 1 | 新文 2026-12-11-consumer-goods-standard-upgrade-furniture.html（消费品国家标准升级工作方案印发：家居行业42项国标将迎调整，床垫标准三年升级路线图明确），success:1, remain:8
+               | 部署 commit 84737eab（首次发布）+ 7306d92（wordCount 同步至线上实测 1028），60 文件全树同步，Pages built
+               | 主题：12月8日市场监管总局（国家标准委）印发《加快推进消费品国家标准升级工作方案（2026—2028年）》，到2028年制修订重点消费品国标400项以上、新修订升级比例超30%、国际一致性95%以上、431项研制任务、八方面任务；据网易（转浙江省家具行业协会）报道，家具及直接配套领域约42项、智能家具列入4项（智能沙发/智能座椅/智能衣柜等，拟增电气安全/电磁兼容/智能化功能条款）；「标准政策」聚类首篇（事件型快讯）
+               | 六源同文：12月10日新华社/中国消费者报/腾讯新闻/电器杂志/网易等见报；导语两条 noopener nofollow 外链（新华社商务部转载、中国消费者报新浪财经）；「智能沙发等」的「等」字未越界扩展为智能床垫；全文零床垫品牌名；全部目标数字归因发布会与报道，本站未作独立核实、不构成选购建议
+               | 正文 1028 汉字（严格口径，目标 950–1050）、床垫 13 次（1.26%，目标 1.0–1.4%）；meta description 152 全字符；JSON-LD 5 节点 Article（非 NewsArticle），wordCount=1028 动态一致、citation=2、datePublished 2026-12-11
+               | 联审：SEO 92 / 编辑 90 / 链接 88→92+，3 项 P1 全部修复（wordCount 994→1028 同步、nav 标签错配「酒店采购指数标杆品牌」→「国标升级方案」、12-10 稿 nav 条目回归），全站 48 页 nav/footer 重同步
+               | 集成：全站 48 页 nav/footer 同步；首页新卡 1 张、新链 3 处；12-10 稿 related 入站回链；sitemap 47→48（lastmod 2026-12-11、priority 0.7）
+               | 线上核验 43/43 全通过、失败 0（?v=20261211r1）；线上/本地 MD5 72ba4f658c10692a2f47e614ba4c64c0
+               | 脚本：build_stdupgrade.py + integrate_stdupgrade.py + count_strict_1211.py + verify_online_stdupgrade.py
+               | 交付报告：reports/xingye-2026-12-11.md
