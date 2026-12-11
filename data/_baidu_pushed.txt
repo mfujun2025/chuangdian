@@ -44,3 +44,13 @@
                | 线上核验 43/43 全通过、失败 0（?v=20261211r1）；线上/本地 MD5 72ba4f658c10692a2f47e614ba4c64c0
                | 脚本：build_stdupgrade.py + integrate_stdupgrade.py + count_strict_1211.py + verify_online_stdupgrade.py
                | 交付报告：reports/xingye-2026-12-11.md
+2026-12-12 | 1 | 新文 2026-12-12-yiao-global-expansion-smart-mattress-standard.html（宜奥十年转型披露：五大基地年产能600万张，AI智能床垫进入康养试点），success:1, remain:9
+               | 部署 commit 1758499b（61 文件全树同步，父 7306d92），Pages built
+               | 主题：12月11日21财经（南方财经全媒体集团「南海群星传」系列专访）《宜奥十年大跨步》首次系统披露宜奥十年转型数据；ITBear 同日行业稿提供「监测成熟、干预待验证」背景；「企业动态/出海与标准」聚类首篇，站内检索「宜奥」「崔家能」零命中
+               | 事实逐字核对：1983年起家/2015年崔家能接管/2018年美国对华床垫反倾销调查与柬埔寨建厂三个月出货/7天打样15天量产/年营收约3亿元增至10倍/五大基地年产能600万张、出口90多国/60余台检测设备与REACH、16CFR1633、BS5852、BS7177/压缩打卷40→400张、成本十分之一/园区43万㎡；AI智能床垫分布式传感器、α脑波、动态支撑、康养机构试点、智慧床垫标准首批起草单位之一，均标注「据企业介绍」「本站未作独立检测」
+               | 正文 1033 汉字（严格口径，目标 950–1050）、床垫 11 次（1.06%，目标 1.0–1.4%）；meta description 150 字；JSON-LD 5 节点 Article（非 NewsArticle），wordCount=1033 由构建脚本自动取页面实测（无同步漂移）、citation=2、datePublished 2026-12-12
+               | 部署前本地预检 44/44 全通过（非网络断言），0 失败才上线；两条权威外链 21财经 + ITBear 均 noopener nofollow；正文内链 5 条、相关阅读 5 条；医疗/投资/绝对化/禁链四篇 0 命中
+               | 集成（integrate_yiao_1212.py 幂等，复跑 0 变更）：全站 49 页 nav/footer 同步；首页新卡 1 张、新链 3 处；12-11 稿 related 入站回链 6 条；sitemap 48→49（lastmod 2026-12-12、priority 0.7）
+               | 线上核验 45/45 全通过、失败 0（?v=20261212r1）；线上/本地 MD5 034fc22235c9066df296484efa459958
+               | 脚本：build_yiao_1212.py + integrate_yiao_1212.py + verify_online_yiao_1212.py
+               | 交付报告：reports/xingye-2026-12-12.md
