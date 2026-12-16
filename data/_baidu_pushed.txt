@@ -99,3 +99,16 @@
                | 脚本：build_shanghai_qc_1216.py + integrate_shanghai_qc_1216.py + precheck_local_1216.py + verify_online_shanghai_qc_1216.py
                | 三方联审报告：reports/xingye-2026-12-16-seo.md / -editor.md / -link.md
                | 交付报告：reports/xingye-2026-12-16.md
+2026-12-17 | 1 | 新文 %s.html（舒达发布AI睡眠世界模型：四代演进、数据闭环与概念边界），success:1, remain:9
+               | 部署 commit 81b0446（父 2f1d323c；全树66文件，探针文件经全树同步自动清除），DEPLOY OK，Pages 自动重建
+               | 主题：2026-12-16 深圳「舒达AI具身智能睡眠科技研讨会」发布其命名的AI睡眠世界模型，X1为品牌方所称首款搭载硬件。定位为第4次写舒达、第2次写X1，主轴=方法论/概念边界/数据核验，非硬件参数：四代演进1.0→4.0、「全准强稳」四步闭环（全维映射/千人图谱/动态推演/精准反哺）、研发三年半/近1500条标准数据/超1亿小时消费睡眠数据、76.3%睡眠分期精度（PSG约80%为品牌方参考值）、「世界模型≠事前预判」概念边界、厂商实验室30天测试样本未披露
+               | 双源逐字归因：新浪财经2026-12-17（事件发生/四代演进/模型数据/X1搭载角色，媒体转载非独立验证）＋极客公园2026-12-16（四步闭环/研发周期/76.3%口径交叉核对，页面标注来源互联网属转载）。所有研发与性能数字均带「据舒达方面介绍」前置＋「来自品牌方资料，本站未作独立检测」后置，样本/分期判读方法/对照设置未公开；X1不复述11-04稿硬件参数（960点/65536像素/96亿次/15cm/100级/分区/OTA/L4）；不写联合中科院发布/官方背书/首次上市/行业首个/35999元指导价
+               | 合规红线：零医疗功效词、零投资建议词、零绝对化营销词、零中科院背书扩张、零X1参数复述、零首次上市/价格；复述媒体标题仅保留链接、正文不照搬「首发/颠覆」评价词；JSON-LD citation 用合规改写版避免禁用词进入结构化数据
+               | 正文963汉字（严格口径，目标950-1050）、床垫11次（1.14%，目标1.0-1.4%）；meta description 150字符；JSON-LD 5节点Article（非NewsArticle），wordCount=963构建脚本自动取页面实测、citation=2、about=5、articleSection含行业趋势、datePublished 2026-12-17
+               | SEO团队专家团协作：研究brief（关宇霖，核验纠正「联合中科院发布」「X1首次上市」两类失实表述，定位第4次舒达/概念边界角度）→母稿（文笔舒）→三方联审（SEO欧化成87/编辑艾笔润84/链接连乐桥88，三方零P0、均判Ready to Publish）→主理人整合。采纳编辑P1-1/1-2/1-3/1-4（清除其一其二/价值在于/启示在于等模板句式，净-40字）+P2-1（导语归因去重复媒体名与破折号）+SEO P1-1（H2-1标题补主词，净-2字）+链接策略师related 5条（时间序列+技术路线+标准+品牌背景，避开正文内链）+12-03预告稿入站回链（预告→结果双向边）。跳过SEO P2-2（`ol`清单化，零SEO增益+解析风险）、编辑P2-2长句改写（保字数基线）；整合后字数1021→963、密度1.08%→1.14%
+               | 部署前本地预检51/51全通过（非网络断言，0失败）；两条权威外链新浪财经+极客公园均https/noopener nofollow；正文内链5条、相关阅读5条；医疗/投资/绝对化/中科院背书/X1参数/首次上市价格/禁链/他稿关税词/ markdown残留 0命中
+               | 集成（integrate_ai_sleep_world_model_1217.py幂等，复跑0变更）：全站54页nav/footer同步（footer宽松正则兼容首页）；首页新卡1张、新链3处(nav/卡片/footer)；12-03预告稿related入站回链1条（区块内href判重）；sitemap 53→54（lastmod 2026-12-17，priority 0.7）
+               | 部署插曲：首次 deploy 遇 GitHub 403「At least one email address must be verified to do that」账户级写门禁（token scopes/权限均正常，git push/noreply邮箱同样被拦）；Contents API 探测写成功后重试全树部署即成功——判定为 GitHub 邮箱验证门禁瞬时抖动，非凭据/代码问题，未静默跳过
+               | 脚本：build_ai_sleep_world_model_1217.py + integrate_ai_sleep_world_model_1217.py + verify_draft_1217.py + precheck_local_1217.py + verify_online_ai_sleep_world_model_1217.py + append_ledger_1217.py
+               | 三方联审报告：reports/xingye-2026-12-17-seo.md / -editor.md / -link.md
+               | 交付报告：reports/xingye-2026-12-17.md
