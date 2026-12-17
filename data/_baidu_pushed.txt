@@ -112,3 +112,15 @@
                | 脚本：build_ai_sleep_world_model_1217.py + integrate_ai_sleep_world_model_1217.py + verify_draft_1217.py + precheck_local_1217.py + verify_online_ai_sleep_world_model_1217.py + append_ledger_1217.py
                | 三方联审报告：reports/xingye-2026-12-17-seo.md / -editor.md / -link.md
                | 交付报告：reports/xingye-2026-12-17.md
+2026-12-18 | 1 | 新文 2026-12-18-qisheng-smart-bed-wake-patent.html（麒盛科技智能床睡眠唤醒专利申请公开：分龄参数与三阶段控制），success:1, remain:9
+               | 部署 commit COMMIT_PLACEHOLDER（全树55文件），DEPLOY OK，Pages 自动重建
+               | 主题：国家知识产权局2026-12-15公开麒盛科技一项发明专利申请「智能床睡眠唤醒方法、系统、装置和计算机设备」（申请公布号CN123285321A、申请号CN202611518554.X，公布日2026-12-15/申请日2026-09-28，发明人单华锋等8人，代理机构杭州华进联浙知识产权代理有限公司，分类号A47C31/12、A47C17/86、A47C19/22）。据专利摘要，按年龄阶段标识获取分龄参数集（光照目标参数/床体目标运动轨迹/唤醒动作引导序列/目标助起姿态参数），连续唤醒分三阶段：光照渐变+床体按轨迹运动→维持光照+唤醒动作引导序列→维持光照+唤醒音频+床体运动至助起姿态对应位置。法律状态为专利申请公开、非授权；目的表述「兼顾唤醒有效性与使用舒适性」来自申请文件、非独立测评结论
+               | 双源逐字归因：东方财富财富号2026-12-17（转述国知局公开信息，著录项目+摘要，媒体转述非独立验证）＋IPRdaily 2022-02-18（早年唤醒专利CN112472949A技术沿革背景，旧文、效果表述不作事实引用）。主源财务/股价/排名（24.83亿/-1127.46万/9of17/11of17/同业对比）全部剔除
+               | 合规红线：零医疗功效词、零投资建议词、零绝对化营销词（首次/首发/领先/唯一/黑科技等）、零法律状态误写（授权/获批）、零他稿关税欧盟词；「公开≠授权≠量产≠效果验证」边界提示完整；正文不加图不列表
+               | 正文1040汉字（严格口径，目标950-1050）、床垫12次（1.15%，目标1.0-1.4%）；meta description 156字；JSON-LD 5节点Article（非NewsArticle），wordCount=1040构建脚本自动取页面实测、citation=2、about=5、articleSection含市场动态、datePublished 2026-12-18
+               | SEO团队专家团协作：研究brief（关宇霖，锁定申请公开非授权、主源财务数据全禁用、技术沿革仅作背景）→母稿（文笔舒）→三方联审（SEO欧化成90/Ready、编辑艾笔润85/小修后可发、链接连乐桥89/Ready，三方零P0）→主理人整合。字数口径纠正：撰稿人自报990为「剔除导语」错误口径，主理人核对前日wordCount=963含导语后确认正确口径=含导语，母稿1194→1040字（主理人分5轮压缩，保留全部事实/归因/内链/外链）。采纳编辑P1-1~P1-5（去元话语/其一其二清单腔/内链话术模板/授权句简化/归因去重）+SEO P1-1（H2-1标题补主词）+链接related 5条（时间序列+技术路线+标准+品牌背景+评价框架，避开正文内链）+11-14收购稿与11-18专利稿双入站回链（品牌簇+专利簇）。跳过SEO列表化（解析风险，与前日一致）、结语补主词（与标题补主词互斥，避免破1050）
+               | 部署前本地预检48/48全通过（非网络断言，0失败）；两条权威外链均https/noopener nofollow；正文内链5条、相关阅读5条；医疗/投资/绝对化/法律误写/他稿词/markdown残留 0命中
+               | 集成（integrate_qisheng_wake_patent_1218.py幂等，复跑0变更）：全站55页nav/footer同步（footer宽松正则兼容首页）；首页新卡1张、新链3处(nav/卡片/footer)；11-14与11-18 related入站回链各1条（区块内href判重）；sitemap 54→55（lastmod 2026-12-18，priority 0.7）
+               | 脚本：build_qisheng_wake_patent_1218.py + integrate_qisheng_wake_patent_1218.py + verify_draft_1218.py + precheck_local_1218.py + verify_online_qisheng_wake_patent_1218.py + append_ledger_1218.py + fix_ledger_commit_1218.py
+               | 三方联审报告：reports/xingye-2026-12-18-seo.md / -editor.md / -link.md
+               | 交付报告：reports/xingye-2026-12-18.md
