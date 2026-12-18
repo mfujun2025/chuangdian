@@ -124,3 +124,15 @@
                | 脚本：build_qisheng_wake_patent_1218.py + integrate_qisheng_wake_patent_1218.py + verify_draft_1218.py + precheck_local_1218.py + verify_online_qisheng_wake_patent_1218.py + append_ledger_1218.py + fix_ledger_commit_1218.py
                | 三方联审报告：reports/xingye-2026-12-18-seo.md / -editor.md / -link.md
                | 交付报告：reports/xingye-2026-12-18.md
+2026-12-19 | 1 | 新文 2026-12-19-cpsc-mattress-flammability-recall.html（床垫召回：约135件盒装压缩床垫，核对标识、停止使用、申请退款），success:1, remain:9
+               | 部署 commit COMMIT_PLACEHOLDER（全树56文件），DEPLOY OK，Pages 自动重建
+               | 主题：美国消费品安全委员会（CPSC）2026-12-17发布27-140号盒装压缩床垫易燃性召回公告。据官方公告，一家美国纽约州床垫企业的三款蓝/灰/白盒装压缩床垫（厚4至9英寸、六种尺寸含full XL 80×54/queen 80×60/California king 84×72及72×36、75×30、80×34英寸）因违反美国联邦床垫易燃性强制标准、存在火灾致严重伤害或死亡风险被召回，约135件，2025年7月至2026年5月经美国一家电商平台售出、售价94至192美元、制造地美国；侧面白色标签Prototype ID 914382为识别码；无事故伤害报告（无报告不等于无风险）；补救为立即停用、全额退款、顶面记号笔写RECALLED拍照弃置
+               | 双源逐字归因：美国消费品安全委员会官方召回栏目 cpsc.gov/Recalls（监管机构一手，导语归因）＋该机构易燃织物官方说明 Flammable-Fabrics-Act（危害措辞归因）。两条均.gov无品牌名栏目页、noopener nofollow；原召回详情页URL含企业名故不写入
+               | 零品牌名监管稿：企业/型号/电话/邮箱/召回详情页URL一律泛称或隐去，正文零法规编号（不写16 CFR 1632/1633）；零医疗功效词、零投资建议词、零绝对化营销词、零他稿串味词（EUDR/反倾销/关税/301/零毁林）；"无报告不等于无风险"边界完整
+               | 正文981汉字（严格口径，目标950-1050）、床垫13次（1.33%，目标1.0-1.4%）；meta description 155字；JSON-LD 5节点Article（非NewsArticle），wordCount=981构建脚本自动取页面实测、citation=2、about=5、articleSection含市场动态、datePublished 2026-12-19
+               | SEO团队专家团协作：研究brief（关宇霖，锁定零品牌名/事实清单/不写法规编号）→母稿（文笔舒）→三方联审（SEO欧化成81/零P0、编辑艾笔润82/零P0、链接连乐桥87/Ready，三方零P0）→主理人整合。采纳编辑P1-1~P1-5（净删5处AI痕迹句+RECALLED加中文注解）、SEO P1-1（结语补主词"床垫召回"）、三方联合主推标题B（含精确短语）、链接外链锚文本优化；跳过P2列表化（解析风险）/导语精简/H2-2机构名精简（监管稿逐字归因属严谨性）。整合后981字/1.33%
+               | 部署前本地预检48/48全通过（非网络断言，0失败）；两条权威外链均https .gov/noopener nofollow；正文内链5条、相关阅读5条（EUDR合规/国内抽查/智能分级/材料查验/国标升级）；医疗/投资/绝对化/串味/法规编号/品牌名 零命中
+               | 集成（integrate_cpsc_mattress_recall_1219.py幂等，复跑0变更）：全站56页nav/footer同步；首页新卡1张、新链3处(nav/卡片/footer)；12-16抽查稿与12-11国标稿related各注入1条入站回链（判重限定section.related内）；sitemap 55→56（lastmod 2026-12-19，priority 0.7）。修复：初版卡片模板% s前多写/articles/致href双斜杠+重复插入，已清理2张错误卡并改模板，重跑幂等确认
+               | 脚本：build_cpsc_mattress_recall_1219.py + integrate_cpsc_mattress_recall_1219.py + verify_draft_1219.py + precheck_local_1219.py + verify_online_cpsc_mattress_recall_1219.py + append_ledger_1219.py + fix_ledger_commit_1219.py
+               | 三方联审报告：reports/xingye-2026-12-19-seo.md / -editor.md / -link.md
+               | 交付报告：reports/xingye-2026-12-19.md
