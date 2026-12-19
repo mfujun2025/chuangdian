@@ -137,7 +137,7 @@
                | 三方联审报告：reports/xingye-2026-12-19-seo.md / -editor.md / -link.md
                | 交付报告：reports/xingye-2026-12-19.md
 2026-12-20 | 1 | 新文 2026-12-20-ime-india-mattress-expo-chennai.html（印度床垫制造展IME钦奈站今日收官：聚焦床垫制造生态的B2B平台），success:1, remain:9
-               | 部署 commit COMMIT_PLACEHOLDER（全树57文件），DEPLOY OK，Pages 自动重建
+               | 部署 commit 06e1288ce1dd9d756c1d6ee0fbb018d0c3d645d1（全树57文件），DEPLOY OK，Pages 自动重建
                | 主题：印度床垫制造展 IME 钦奈站收官，展期2026-12-18至20（今日最后一天），场馆钦奈贸易中心（Chennai Trade Centre）。来源A主办方官网 indiamattresstechexpo.com/Home（一手）：展会全称 India Mattresstech & Upholstery Supplies Expo、简称IME，官网自我定位为面向床垫制造与软体家具供应行业的B2B平台、标语称深耕印度床垫制造生态十年；三站钦奈18–20 Dec 2026(CTC)/孟买18–20 Sept 2026(BEC)/德里NCR主站3–6 March 2027(IEML)；展品环节 Machinery/Fabric/Foam/Adhesive/Components/Packaging Solutions。来源B展会资讯平台聚展网 jufair.com（二手）：上届数据总面积15000平方米、参展企业289家、观众22000人（均标注上届口径，非本届现场统计）；另一称呼India Mattress Expo/印度睡眠展-印度床垫展；主办单位Unitech Exhibitions Pvt Ltd；企业来源地中国、英国、美国、中国香港、迪拜、韩国、法国、新加坡、土耳其等
                | 双源逐字归因：导语归因主办方官网（一手）；上届数据每次带「据展会资讯平台整理/上届数据」口径（二手）；两条外链均https/noopener nofollow。展会定位与标语标注主办方自我表述；招商话术（专业展览会/最佳平台）中性改述不作事实采用
                | 零品牌名展会稿：正文无官网testimonials企业名（SheelaFoam/Duroflex/SleepKare等）；零医疗功效词、零投资建议词、零绝对化营销词（含"唯一/最佳/首发"）、零他稿串味词、零招商引流词（门票/展位/名录）、零无来源细节（成交额/签约/本届数据）
