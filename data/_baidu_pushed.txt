@@ -136,3 +136,15 @@
                | 脚本：build_cpsc_mattress_recall_1219.py + integrate_cpsc_mattress_recall_1219.py + verify_draft_1219.py + precheck_local_1219.py + verify_online_cpsc_mattress_recall_1219.py + append_ledger_1219.py + fix_ledger_commit_1219.py
                | 三方联审报告：reports/xingye-2026-12-19-seo.md / -editor.md / -link.md
                | 交付报告：reports/xingye-2026-12-19.md
+2026-12-20 | 1 | 新文 2026-12-20-ime-india-mattress-expo-chennai.html（印度床垫制造展IME钦奈站今日收官：聚焦床垫制造生态的B2B平台），success:1, remain:9
+               | 部署 commit COMMIT_PLACEHOLDER（全树57文件），DEPLOY OK，Pages 自动重建
+               | 主题：印度床垫制造展 IME 钦奈站收官，展期2026-12-18至20（今日最后一天），场馆钦奈贸易中心（Chennai Trade Centre）。来源A主办方官网 indiamattresstechexpo.com/Home（一手）：展会全称 India Mattresstech & Upholstery Supplies Expo、简称IME，官网自我定位为面向床垫制造与软体家具供应行业的B2B平台、标语称深耕印度床垫制造生态十年；三站钦奈18–20 Dec 2026(CTC)/孟买18–20 Sept 2026(BEC)/德里NCR主站3–6 March 2027(IEML)；展品环节 Machinery/Fabric/Foam/Adhesive/Components/Packaging Solutions。来源B展会资讯平台聚展网 jufair.com（二手）：上届数据总面积15000平方米、参展企业289家、观众22000人（均标注上届口径，非本届现场统计）；另一称呼India Mattress Expo/印度睡眠展-印度床垫展；主办单位Unitech Exhibitions Pvt Ltd；企业来源地中国、英国、美国、中国香港、迪拜、韩国、法国、新加坡、土耳其等
+               | 双源逐字归因：导语归因主办方官网（一手）；上届数据每次带「据展会资讯平台整理/上届数据」口径（二手）；两条外链均https/noopener nofollow。展会定位与标语标注主办方自我表述；招商话术（专业展览会/最佳平台）中性改述不作事实采用
+               | 零品牌名展会稿：正文无官网testimonials企业名（SheelaFoam/Duroflex/SleepKare等）；零医疗功效词、零投资建议词、零绝对化营销词（含"唯一/最佳/首发"）、零他稿串味词、零招商引流词（门票/展位/名录）、零无来源细节（成交额/签约/本届数据）
+               | 正文1018汉字（严格口径，目标950-1050）、床垫11次（1.08%，目标1.0-1.4%）；meta description 159字；JSON-LD 5节点Article（非NewsArticle），wordCount=1018构建脚本自动取页面实测、citation=2、about=5、articleSection含市场动态、datePublished 2026-12-20
+               | SEO团队专家团协作：研究brief（关宇霖，锁定上时数据口径/零品牌名/避开串稿页）→母稿（文笔舒）→三方联审（SEO欧化成/编辑艾笔润/链接连乐桥，三方零P0）→主理人整合。主理人独立实测1018字/1.08%（不采信自报）；整合微调内链锚文本去串味词（欧盟零毁林法规输欧合规→欧盟输欧环保合规要求）
+               | 部署前本地预检全通过（非网络断言，0失败）；两条权威外链均https/noopener nofollow；正文内链5条、相关阅读5条（广交会/高点展/宜奥出海/EUDR合规/材质介绍）；医疗/投资/绝对化/串味/招商引流/品牌名 零命中
+               | 集成（integrate_ime_india_1220.py幂等，复跑0变更）：全站57页nav/footer同步；首页新卡1张、新链3处(nav/卡片/footer)；广交会稿与高点展稿related各注入1条入站回链（判重限定section.related内）；sitemap 56→57（lastmod 2026-12-20，priority 0.7）
+               | 脚本：build_ime_india_1220.py + integrate_ime_india_1220.py + verify_draft_1220.py + precheck_local_1220.py + verify_online_ime_india_1220.py + append_ledger_1220.py + fix_ledger_commit_1220.py
+               | 三方联审报告：reports/xingye-2026-12-20-seo.md / -editor.md / -link.md
+               | 交付报告：reports/xingye-2026-12-20.md
