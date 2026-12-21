@@ -148,3 +148,15 @@
                | 脚本：build_ime_india_1220.py + integrate_ime_india_1220.py + verify_draft_1220.py + precheck_local_1220.py + verify_online_ime_india_1220.py + append_ledger_1220.py + fix_ledger_commit_1220.py
                | 三方联审报告：reports/xingye-2026-12-20-seo.md / -editor.md / -link.md
                | 交付报告：reports/xingye-2026-12-20.md
+2026-12-22 | 1 | 新文 2026-12-22-guizhou-mattress-quality-spot-check.html（贵州床垫抽查50批次未发现不合格：沙发同期不合格率20%），success:1, remain:9
+               | 部署 commit ca81e6c806f5bb2071d5f804b4513b7fbd87742f（全树70文件），DEPLOY OK，Pages 自动重建
+               | 主题：贵州省市场监管局2026-12-21发布《关于农用薄膜等25种产品质量监督抽查结果的通告》（落款2026-12-18），床垫为第八项、沙发为第十一项，属同一次通告下两项独立抽查。床垫：37家企业50批次，涉贵阳/遵义/六盘水/安顺/毕节/铜仁/黔东南州/黔南州/黔西南州9个市（州），依据QB/T1952.2-2023《软体家具 弹簧软床垫》与GB/T 26706-2025《软体家具 棕纤维弹性床垫》，原文「经检验，未发现不合格产品」。沙发：30家企业30批次，6家企业6批次不合格，项目为甲醛释放量与泡沫塑料要求（回弹性能），不合格率20.00%，依据QB/T 1952.1-2023
+               | 一手源 amr.guizhou.gov.cn/xwzx/tzgg/202612/t20261221_91222757.html（政府原文，导语归因）；外链2 openstd.samr.gov.cn 标准信息公共服务平台（H2-3中性查询指引，非通告内容）；两条https均noopener nofollow
+               | 正负对照+标准差异角度：与12-16上海按摩床垫抽查稿（电气安全/2批次不合格）构成质量监管聚类第二站，H2-4显式区隔「上海稿讲电气安全，本篇讲标准差异」，防蚕食。零品牌名政策稿：正文不点通告附件任何企业名/型号
+               | 防误读：0/50不等于100%合格，正文逐字引「未发现不合格产品」，禁写「合格率100%/全部合格」；沙发20.00%限于本次30批次样品；两项独立抽查不构成品类安全性比较；结论不推成全省/全国
+               | 正文1002汉字（严格口径，目标950-1050）、床垫13次（1.30%，目标1.0-1.4%）；meta description 158字；JSON-LD 5节点Article（非NewsArticle），wordCount=1002构建脚本自动取页面实测、citation=2、about=5、articleSection含质量监管、datePublished 2026-12-22
+               | SEO团队专家团协作：研究brief（关宇霖，锁定一手源逐字归因/正负对照/禁历史数据串台）→母稿（文笔舒）→三方联审（SEO欧化成94/编辑艾笔润87/链接连乐桥87，零P0）→主理人整合。整合采纳编辑P0（删H2-2末重复句−25字）+导语/H2-1断句（净0）+链接P0（S2归因消歧：深链指向GB/T26706-2025，改「GB/T 26706-2025标准信息可在…查询」）+链接P1（内链③桥接句「功能特性检测维度」精确化），跳过编辑P1-1B/P1-2与全部P2。主理人独立实测1002字/1.30%不采信自报（母稿自报1025）
+               | 部署前本地预检50/50全通过（非网络断言，0失败）；集成幂等（首跑58页nav/footer+首页卡1+相关回链2+sitemap58，复跑全0变更）；正文内链5、相关阅读5（健康寝具团标/CPSC召回/智能分级/工效学认证/EUDR合规）、外链2
+               | 脚本：verify_draft_1222.py + build_guizhou_spot_check_1222.py + integrate_guizhou_spot_check_1222.py + precheck_local_1222.py + verify_online_guizhou_1222.py + append_ledger_1222.py
+               | 三方联审报告：reports/xingye-2026-12-22-seo.md / -editor.md / -link.md
+               | 交付报告：reports/xingye-2026-12-22.md
